@@ -1,0 +1,27 @@
+{
+  "name": "Top-Down Maze",
+  "width": 800,
+  "height": 600,
+  "backgroundColor": "#16213e",
+  "mode": "topdown",
+  "sprites": [
+    { "key": "player", "width": 28, "height": 28, "color": "#e94560" },
+    { "key": "wall", "width": 40, "height": 40, "color": "#0f3460" },
+    { "key": "gem", "width": 20, "height": 20, "color": "#00fff5" }
+  ],
+  "entities": [
+    { "id": "player", "type": "player", "x": 80, "y": 80, "width": 28, "height": 28, "sprite": "player", "color": "#e94560", "maxSpeed": 180, "mode": "topdown" },
+    { "id": "w1", "type": "solid", "x": 400, "y": 20, "width": 800, "height": 40, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w2", "type": "solid", "x": 400, "y": 580, "width": 800, "height": 40, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w3", "type": "solid", "x": 20, "y": 300, "width": 40, "height": 600, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w4", "type": "solid", "x": 780, "y": 300, "width": 40, "height": 600, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w5", "type": "solid", "x": 250, "y": 200, "width": 40, "height": 240, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w6", "type": "solid", "x": 550, "y": 400, "width": 40, "height": 240, "sprite": "wall", "color": "#0f3460" },
+    { "id": "w7", "type": "solid", "x": 400, "y": 300, "width": 200, "height": 40, "sprite": "wall", "color": "#0f3460" },
+    { "id": "g1", "type": "collectible", "x": 150, "y": 150, "width": 20, "height": 20, "sprite": "gem", "color": "#00fff5", "points": 15 },
+    { "id": "g2", "type": "collectible", "x": 400, "y": 150, "width": 20, "height": 20, "sprite": "gem", "color": "#00fff5", "points": 15 },
+    { "id": "g3", "type": "collectible", "x": 650, "y": 150, "width": 20, "height": 20, "sprite": "gem", "color": "#00fff5", "points": 15 },
+    { "id": "g4", "type": "collectible", "x": 150, "y": 450, "width": 20, "height": 20, "sprite": "gem", "color": "#00fff5", "points": 15 },
+    { "id": "g5", "type": "collectible", "x": 650, "y": 450, "width": 20, "height": 20, "sprite": "gem", "color": "#00fff5", "points": 25 }
+  ]
+}

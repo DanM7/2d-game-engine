@@ -1,0 +1,33 @@
+{
+  "name": "Platformer Demo",
+  "width": 1600,
+  "height": 600,
+  "backgroundColor": "#1a1a2e",
+  "mode": "platformer",
+  "sprites": [
+    { "key": "player", "width": 32, "height": 48, "color": "#4ecca3" },
+    { "key": "ground", "width": 64, "height": 32, "color": "#393e46" },
+    { "key": "platform", "width": 48, "height": 16, "color": "#6c757d" },
+    { "key": "coin", "width": 24, "height": 24, "color": "#ffd700" }
+  ],
+  "animations": [
+    { "name": "idle", "frames": ["player"], "frameRate": 4 },
+    { "name": "run", "frames": ["player"], "frameRate": 8 },
+    { "name": "jump", "frames": ["player"], "frameRate": 4 }
+  ],
+  "entities": [
+    { "id": "player", "type": "player", "x": 100, "y": 400, "width": 32, "height": 48, "sprite": "player", "color": "#4ecca3", "maxSpeed": 220, "jumpForce": 380 },
+    { "id": "ground1", "type": "solid", "x": 400, "y": 560, "width": 800, "height": 32, "sprite": "ground", "color": "#393e46" },
+    { "id": "ground2", "type": "solid", "x": 1200, "y": 560, "width": 800, "height": 32, "sprite": "ground", "color": "#393e46" },
+    { "id": "plat1", "type": "solid", "x": 300, "y": 450, "width": 120, "height": 16, "sprite": "platform", "color": "#6c757d" },
+    { "id": "plat2", "type": "solid", "x": 500, "y": 380, "width": 120, "height": 16, "sprite": "platform", "color": "#6c757d" },
+    { "id": "plat3", "type": "solid", "x": 700, "y": 320, "width": 120, "height": 16, "sprite": "platform", "color": "#6c757d" },
+    { "id": "plat4", "type": "solid", "x": 950, "y": 400, "width": 160, "height": 16, "sprite": "platform", "color": "#6c757d" },
+    { "id": "plat5", "type": "solid", "x": 1300, "y": 350, "width": 120, "height": 16, "sprite": "platform", "color": "#6c757d" },
+    { "id": "coin1", "type": "collectible", "x": 300, "y": 410, "width": 24, "height": 24, "sprite": "coin", "color": "#ffd700", "points": 10 },
+    { "id": "coin2", "type": "collectible", "x": 500, "y": 340, "width": 24, "height": 24, "sprite": "coin", "color": "#ffd700", "points": 10 },
+    { "id": "coin3", "type": "collectible", "x": 700, "y": 280, "width": 24, "height": 24, "sprite": "coin", "color": "#ffd700", "points": 10 },
+    { "id": "coin4", "type": "collectible", "x": 950, "y": 360, "width": 24, "height": 24, "sprite": "coin", "color": "#ffd700", "points": 25 },
+    { "id": "coin5", "type": "collectible", "x": 1300, "y": 310, "width": 24, "height": 24, "sprite": "coin", "color": "#ffd700", "points": 10 }
+  ]
+}

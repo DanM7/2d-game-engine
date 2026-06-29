@@ -1,0 +1,23 @@
+{
+  "name": "2d-game-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:platformer": "vite --config examples/platformer/vite.config.ts --host 0.0.0.0",
+    "dev:topdown": "vite --config examples/topdown/vite.config.ts --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "phaser": "^3.87.0",
+    "zod": "^3.24.1"
+  }
+}
